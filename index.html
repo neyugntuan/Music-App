@@ -1,0 +1,83 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mUsIc aPp</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div>
+          <h1>MP3 Player</h1>
+        </div>
+        <label for="fileInput" class="upload-label">
+          <span>Upload MP3</span>
+          <input id="fileInput" accept=".mp3,audio/mpeg" type="file" multiple />
+        </label>
+      </header>
+
+      <main class="main-layout">
+        <section class="playlist-panel panel">
+          <div class="panel-header">
+            <h2>Playlist</h2>
+            <span id="playlistCount" class="muted-text">0 bài hát</span>
+          </div>
+          <div id="songList" class="song-list">
+            <p class="empty-text">Chưa có dữ liệu. Hãy upload file mp3.</p>
+          </div>
+        </section>
+
+        <section class="player-panel panel">
+          <div class="panel-header">
+            <h2>Now Playing</h2>
+          </div>
+
+          <div class="cover-box">
+            <div class="fake-cover">
+              <img src="Super-Mario-Bros-1985.png" alt="mario-cover" />
+            </div>
+          </div>
+
+          <div class="current-song-box">
+            <p id="currentSongName" class="current-song-name">
+              Chưa có bài hát nào được chọn
+            </p>
+            <p class="muted-text">Local Music Player</p>
+          </div>
+
+          <div class="control-group">
+            <button id="togglePlayBtn" class="btn btn-primary">Play</button>
+            <button id="playFavoritesBtn" class="btn">Play Favorites</button>
+            <button id="shuffleFavoritesBtn" class="btn">
+              Shuffle Favorites
+            </button>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="muted-text">Tổng bài hát</span>
+              <strong id="totalSongs">0</strong>
+            </div>
+            <div class="stat-card">
+              <span class="muted-text">Favorite</span>
+              <strong id="totalFavorites">0</strong>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bottom-player">
+        <div class="bottom-player-info">
+          <p class="bottom-title">Player</p>
+          <p id="bottomCurrentSong" class="bottom-song-name">
+            Chưa có bài nào được phát
+          </p>
+        </div>
+
+        <audio id="audioPlayer" controls class="audio-player"></audio>
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
